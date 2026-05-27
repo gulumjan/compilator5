@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compilator</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./error.js"></script>
+    <script src="./lexer.js"></script>
+    <script src="./parser.js"></script>
+    <script src="./generator.js"></script>
+    <script src="./translate.js"></script>
+    <script src="./main.js"></script>
+  </head>
+  <body>
+    <section class="editor-container">
+      <div class="toolbar">
+        <div class="left">
+          <button id="translate">▶ Run</button>
+        </div>
+        <div class="right">
+          <button id="copy">📋 Copy</button>
+          <select id="lang">
+            <option value="Java">Java</option>
+            <option value="C">C</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="editors">
+        <div class="editor-block">
+          <div class="title">INPUT</div>
+          <div class="editor-wrapper">
+            <div class="line-numbers" id="input-lines"><span>1</span></div>
+            <textarea id="input"></textarea>
+          </div>
+        </div>
+
+        <div class="editor-block">
+          <div class="title">OUTPUT</div>
+          <div class="editor-wrapper">
+            <div class="line-numbers" id="output-lines"><span>1</span></div>
+            <textarea id="output" readonly></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
